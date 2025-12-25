@@ -1,0 +1,155 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, #00222fff, #002222ff);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.main {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+
+    padding: 20px;
+    border-radius: 20px;
+    width: 800px;
+}
+
+.searc_bar{
+    background: #000;
+    width: 380px;
+    margin-left: 20px;
+ margin-left: 20px;
+  display: flex;
+  border: 1px solid #ddd;
+
+    height: auto;
+}
+
+.main input {
+    /* width: 80%; */
+    padding: 5px 5px ;
+    font-size: 20px;
+   
+
+    outline: none;
+   
+    flex: 1;
+    
+
+    border:none;
+
+
+}
+
+.main button {
+ padding: 5px 20px ;
+ border: #ddd;
+ font-size: 19px;
+ color: #fff;
+ background: green;
+ cursor: pointer;
+
+}
+
+#info{
+    margin: 20px;
+
+    padding: 20px;
+    border-radius: 20px;
+  /* background:  rgba(238, 235, 235); */
+  /* box-shadow: 2px 2px 10px  rgba(238, 235, 235), */
+  /* 2px 3px 15px #ffff; */
+  
+}
+
+#info h1 i {
+     color: #fff; /* default warm yellow */
+    filter: drop-shadow(0 0 6px rgba(255, 213, 79, 0.6))
+            drop-shadow(0 0 12px rgba(36, 105, 242, 0.4));
+    font-size: 80px;
+
+
+}
+
+#info h1 {
+    display: flex;
+    flex-direction: column;
+    /* background: #fff; */
+    text-shadow:  3px 2px 10px #000;
+    padding: 20px;
+}
+
+#info h1, h1 i {
+    /* float: right; */
+
+}
+
+.name {
+   
+     padding: 10px;
+     /* background-color: #0072ff; */
+     
+
+
+}
+
+.name h2 {
+    font-size: 50px;
+    margin-top:  10px;
+ text-shadow:  3px 2px 15px #333;
+   color: #fff;
+    
+}
+
+.span {
+    color: #fff;
+    font-weight: bold;
+ text-shadow:  3px 2px 15px #000;
+ margin-top: 15px;
+
+}
+p{
+    color: #333;
+}
+
+.icons {
+    /* background-color: #333eee; */
+    display: flex;
+    justify-content: space-around;
+    padding: 13px;
+    margin-top: 20px;
+
+}
+
+.icon {
+    background-color: #e5ecedae;
+    color: #822222;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px #000;
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 12px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+ box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+}
+
+.icon i {
+     color: rgba(251, 193, 5, 0.937); 
+    filter: drop-shadow(0 0 5px rgba(122, 208, 250, 0.936));
+
+
+    font-size: 28px;
+
+}
+
